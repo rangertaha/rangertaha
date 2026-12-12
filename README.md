@@ -1,6 +1,6 @@
 ## Hi, I'm Rangertaha
 
-Builder of intelligent systems, Principal Cloud-Native Architect, and Systems Architect specializing in distributed systems, DevOps, Cybersecurity, observability, platform engineering, and AI-powered automation.
+Builder of intelligent systems. Principal cloud-native and systems architect working on distributed systems, platform engineering, DevOps, cybersecurity, observability and AI-powered automation, mostly in Go, Rust and Python.
 
 
 <a href="https://github.com/rangertaha/rangertaha">
