@@ -1,6 +1,6 @@
 ## Hi, I'm Rangertaha
 
-Builder of intelligent systems. Principal cloud-native and systems architect working on distributed systems, platform engineering, DevOps, cybersecurity, observability and AI-powered automation.
+Builder of intelligent systems. Principal cloud-native and systems architect working on distributed systems, platform engineering, DevOps, cybersecurity, observability and automation.
 
 Programming for 30 years, since I was a teenager. I started in web frontend and backend development, and over time moved deeper into the backend, security, systems and platforms. I've worked in over 10 languages, but these days I mostly use Python, Go and JavaScript, and more and more Rust. I learn fast and I'm always moving on to what's next.
 
